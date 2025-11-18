@@ -64,10 +64,10 @@ export default function Skills() {
     },
     {
       title: "Front-End",
-      icon: <DiJsBadge className="text-2xl" />,
+      icon: <DiJsBadge className="text-2xl text-red-500" />,
       skills: [
-        { name: "HTML", icon: <DiHtml5 /> },
-        { name: "CSS", icon: <DiCss3 /> },
+        { name: "HTML", icon: <DiHtml5 className="text-blue-500" /> },
+        { name: "CSS", icon: <DiCss3 className="text-red-500" /> },
         { name: "HTML5", icon: <DiHtml5 /> },
         { name: "CSS3", icon: <DiCss3 /> },
         { name: "Bootstrap", icon: <DiBootstrap /> },
@@ -167,7 +167,7 @@ export default function Skills() {
                     key={i}
                     className="flex flex-col items-center p-3 rounded-lg border border-gray-200 hover:bg-blue-50 transition-colors"
                   >
-                    <div className="text-2xl text-gray-1000 mb-2">
+                    <div className="text-2xl text-gray-1000 mb-2 ">
                       {skill.icon}
                     </div>
                     <span className="text-sm text-center text-gray-700">

@@ -2,6 +2,7 @@ import { useState } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./app/Hero/page";
 import Skills from "./app/skills/page";
+import Projects from "./app/projects/page";
 function App() {
   return (
     <>
@@ -9,6 +10,7 @@ function App() {
       <main className="pt-22">
         <Hero />
         <Skills />
+        <Projects />
       </main>
     </>
   );
