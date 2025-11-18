@@ -1,1 +1,17 @@
 @import "tailwindcss";
+
+@keyframes fallIn {
+  from {
+    opacity: 0;
+
+    transform: translateY(30px) translateX(200px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) translateX(0);
+  }
+}
+
+.animate-fall-in {
+  animation: fallIn 0.8s cubic-bezier(0.18, 0.89, 0.32, 1.28) backwards;
+}
